@@ -1,0 +1,486 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Rasmalai ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500&display=swap');
+
+* {box-sizing:border-box;margin:0;padding:0}
+
+:root {
+ --pink:#f8dce6;
+ --wine:#762d48;
+ --rose:#c76c8b;
+ --cream:#fff8f5;
+}
+
+body {
+ background:#f8e5eb;
+ color:var(--wine);
+ font-family:'Poppins',sans-serif;
+ overflow-x:hidden;
+}
+
+body:before {
+ content:"";
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ opacity:.17;
+ background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E");
+ z-index:5;
+}
+
+.page {
+ min-height:100vh;
+ display:none;
+ justify-content:center;
+ align-items:center;
+ padding:25px 20px;
+ text-align:center;
+ position:relative;
+}
+
+.page.active {
+ display:flex;
+ animation:fade .8s ease;
+}
+
+.content {
+ max-width:430px;
+ width:100%;
+}
+
+.eyebrow {
+ letter-spacing:4px;
+ text-transform:uppercase;
+ font-size:10px;
+ margin-bottom:22px;
+ color:#a45a74;
+}
+
+h1,h2 {
+ font-family:'Playfair Display',serif;
+ font-weight:500;
+}
+
+h1 {font-size:clamp(40px,10vw,57px)}
+h2 {font-size:34px;margin-bottom:20px}
+
+p {
+ font-size:14px;
+ line-height:2;
+ margin:18px 0;
+ font-weight:300;
+}
+
+button {
+ background:var(--wine);
+ color:white;
+ border:none;
+ border-radius:40px;
+ padding:14px 26px;
+ margin-top:24px;
+ font-family:inherit;
+ letter-spacing:1px;
+ font-size:12px;
+ cursor:pointer;
+ transition:.3s;
+}
+
+button:active {transform:scale(.96)}
+
+.heart {
+ font-size:48px;
+ margin-bottom:20px;
+ animation:pulse 2s infinite;
+}
+
+.envelope {
+ width:170px;
+ height:115px;
+ background:#d98ba6;
+ border-radius:8px;
+ margin:40px auto 15px;
+ position:relative;
+ display:grid;
+ place-items:center;
+ box-shadow:0 15px 35px #9b496a40;
+}
+
+.envelope:before {
+ content:"";
+ position:absolute;
+ top:0;
+ border-left:85px solid transparent;
+ border-right:85px solid transparent;
+ border-top:65px solid #b95d7e;
+}
+
+.seal {
+ background:#762d48;
+ color:white;
+ border-radius:50%;
+ width:39px;
+ height:39px;
+ display:grid;
+ place-items:center;
+ z-index:2;
+ font-size:18px;
+}
+
+.timeline {
+ border-left:1px solid #d58ba4;
+ margin:30px 10px;
+ text-align:left;
+ padding-left:22px;
+}
+
+.event {
+ margin:25px 0;
+ position:relative;
+}
+
+.event:before {
+ content:"♡";
+ position:absolute;
+ left:-31px;
+ top:0;
+ background:#f8e5eb;
+}
+
+.event strong {
+ font-family:'Playfair Display',serif;
+ font-size:20px;
+}
+
+.love-grid {
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+ margin-top:25px;
+}
+
+.love-item {
+ background:#fff9f8;
+ border:1px solid #f0d0db;
+ border-radius:15px;
+ padding:20px 8px;
+ font-family:'Playfair Display',serif;
+ font-size:17px;
+ cursor:pointer;
+ transition:.3s;
+}
+
+.love-item span {
+ display:block;
+ font-family:'Poppins',sans-serif;
+ font-size:10px;
+ margin-top:8px;
+ color:#a45a74;
+}
+
+.photo {
+ width:210px;
+ height:250px;
+ background:#fff;
+ padding:12px 12px 40px;
+ margin:30px auto;
+ box-shadow:0 12px 25px #71334f30;
+ transform:rotate(-3deg);
+}
+
+.photo img {
+ width:100%;
+ height:100%;
+ object-fit:cover;
+}
+
+.photo small {
+ font-family:'Playfair Display',serif;
+ font-style:italic;
+}
+
+.final-heart {
+ font-size:75px;
+ animation:pulse 2s infinite;
+}
+
+footer {
+ font-size:10px;
+ letter-spacing:2px;
+ margin-top:40px;
+ opacity:.6;
+}
+
+#particles {
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ overflow:hidden;
+ z-index:0;
+}
+
+.particle {
+ position:absolute;
+ bottom:-20px;
+ animation:float 9s linear forwards;
+ opacity:.7;
+}
+
+.content {position:relative;z-index:2}
+
+@keyframes fade {
+ from {opacity:0;transform:translateY(15px)}
+ to {opacity:1;transform:translateY(0)}
+}
+
+@keyframes pulse {
+ 50% {transform:scale(1.12)}
+}
+
+@keyframes float {
+ to {transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+</style>
+</head>
+
+<body>
+<div id="particles"></div>
+
+<!-- PAGE 1 -->
+<section class="page active" id="p0">
+<div class="content">
+<div class="eyebrow">A little something for someone special</div>
+<div class="heart">♡</div>
+<h1>Hey,<br><i>Rasmalai.</i></h1>
+<p>I made a little corner of the internet just for you.</p>
+<div class="envelope">
+<div class="seal">♡</div>
+</div>
+<p>There is a letter waiting inside...</p>
+<button onclick="go(1)">OPEN YOUR LETTER ↗</button>
+<footer>MADE WITH A LITTLE EXTRA LOVE</footer>
+</div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="p1">
+<div class="content">
+<div class="eyebrow">01 — A new beginning</div>
+<h2>Happy New Year,<br><i>my Rasmalai.</i></h2>
+<p>
+Happyyyy New Yearrr! ❤️
+May this year bring you endless happiness,
+success and all the little things your heart wishes for.
+Keep smiling, keep being your crazy self
+and never forget how special you are.
+</p>
+<p>Here's to another year of memories and bakchodi. 🫶🏻</p>
+<button onclick="go(2)">THERE'S MORE →</button>
+</div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="p2">
+<div class="content">
+<div class="eyebrow">02 — Little things I adore</div>
+<h2>It's the little things...</h2>
+<p>Things that make you, well, YOU.</p>
+
+<div class="love-grid">
+<div class="love-item">Your eyes<span>♡</span></div>
+<div class="love-item">Your cheeks<span>♡</span></div>
+<div class="love-item">Your little nose<span>♡</span></div>
+<div class="love-item">Your hair<span>♡</span></div>
+<div class="love-item">Your voice<span>♡</span></div>
+<div class="love-item">Your anger<span>Even this 😭</span></div>
+<div class="love-item">The way you talk<span>♡</span></div>
+<div class="love-item">Your heart<span>Most of all.</span></div>
+</div>
+
+<p>And somehow, you've earned permanent spots in my heart that nobody else could take.</p>
+<button onclick="go(3)">OUR STORY →</button>
+</div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page" id="p3">
+<div class="content">
+<div class="eyebrow">03 — How it all began</div>
+<h2>Funny how life works...</h2>
+
+<div class="timeline">
+<div class="event">
+<strong>Once upon a childhood</strong>
+<p>Two kids, the same school and the same auto rides.</p>
+</div>
+<div class="event">
+<strong>Then came the silence</strong>
+<p>Years passed. Somehow, we stopped talking.</p>
+</div>
+<div class="event">
+<strong>And then, suddenly...</strong>
+<p>We found our way back and became unexpectedly close.</p>
+</div>
+<div class="event">
+<strong>Now, here we are.</strong>
+<p>Making me believe that maybe destiny really does exist.</p>
+</div>
+</div>
+
+<button onclick="go(4)">ONE LAST THING →</button>
+</div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="p4">
+<div class="content">
+<div class="eyebrow">04 — A little reminder</div>
+<div class="final-heart">❤️</div>
+<h1>I'm glad<br>it was you.</h1>
+<p>
+Out of all the unexpected turns life could take,
+I'm really glad one of them brought you back into my life.
+</p>
+<h2><i>I love you,</i><br>Rasmalai.</h2>
+<p>Happy New Year 2027 ✨</p>
+<footer>YOUR VERY OWN LITTLE CORNER OF THE WORLD ♡</footer>
+<button onclick="go(0)">READ IT AGAIN ↻</button>
+</div>
+</section>
+
+<script>
+let current=0;
+
+function go(n) {
+ document.getElementById("p"+current).classList.remove("active");
+ current=n;
+ document.getElementById("p"+current).classList.add("active");
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function particle() {
+ const el=document.createElement("span");
+ el.className="particle";
+ el.innerHTML=["♡","✧","♥","✦"][Math.floor(Math.random()*4)];
+ el.style.left=Math.random()*100+"%";
+ el.style.fontSize=(12+Math.random()*17)+"px";
+ el.style.animationDuration=(6+Math.random()*6)+"s";
+ document.getElementById("particles").appendChild(el);
+ setTimeout(()=>el.remove(),12000);
+}
+setInterval(particle,500);
+</script>
+</body>
+</html>
+
+<!-- BARGAD MUSIC PLAYER -->
+<div id="musicPlayer">
+  <button id="musicToggle" onclick="toggleMusic()">▶</button>
+  <div class="musicInfo">
+    <strong>Bargad ♡</strong>
+    <small> A little song for you</small>
+  </div>
+  <div class="equalizer">
+    <i></i><i></i><i></i><i></i>
+  </div>
+</div>
+
+<audio id="song" loop preload="none">
+  <source src="bargad.mp3" type="audio/mpeg">
+</audio>
+
+<style>
+#musicPlayer {
+ position:fixed;
+ bottom:18px;
+ left:50%;
+ transform:translateX(-50%);
+ z-index:20;
+ background:#762d48;
+ color:white;
+ border-radius:50px;
+ padding:9px 18px 9px 10px;
+ display:flex;
+ align-items:center;
+ gap:12px;
+ box-shadow:0 5px 20px #762d4850;
+ min-width:190px;
+}
+
+#musicToggle {
+ width:38px;
+ height:38px;
+ border-radius:50%;
+ background:#f8dce6;
+ color:#762d48;
+ margin:0;
+ padding:0;
+}
+
+.musicInfo {
+ display:flex;
+ flex-direction:column;
+ text-align:left;
+}
+
+.musicInfo strong {font-size:12px}
+.musicInfo small {font-size:9px;opacity:.7}
+
+.equalizer {
+ display:flex;
+ gap:3px;
+ align-items:center;
+ height:20px;
+}
+
+.equalizer i {
+ width:3px;
+ height:6px;
+ background:#f8dce6;
+ border-radius:5px;
+}
+
+.equalizer.playing i {
+ animation:musicWave .6s infinite alternate;
+}
+
+.equalizer.playing i:nth-child(2) {animation-delay:.2s}
+.equalizer.playing i:nth-child(3) {animation-delay:.4s}
+.equalizer.playing i:nth-child(4) {animation-delay:.1s}
+
+@keyframes musicWave {
+ to {height:19px}
+}
+</style>
+
+<script>
+const song = document.getElementById("song");
+const toggle = document.getElementById("musicToggle");
+const visualizer = document.querySelector(".equalizer");
+
+function toggleMusic() {
+ if(song.paused) {
+   song.play().then(() => {
+     toggle.innerHTML = "Ⅱ";
+     visualizer.classList.add("playing");
+   }).catch(() => {
+     alert("Please check your music file.");
+   });
+ } else {
+   song.pause();
+   toggle.innerHTML = "▶";
+   visualizer.classList.remove("playing");
+ }
+}
+
+song.addEventListener("ended", () => {
+ toggle.innerHTML = "▶";
+ visualizer.classList.remove("playing");
+});
+</script>
